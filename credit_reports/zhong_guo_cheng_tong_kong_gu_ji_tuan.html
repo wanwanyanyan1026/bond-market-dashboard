@@ -18,56 +18,78 @@ table { border-collapse: collapse; width: 100%; font-size: 12.5px; margin: 8px 0
 th, td { border: 1px solid #ddd9d2; padding: 4px 8px; text-align: left; }
 th { background: #f4f2ee; font-weight: 600; }
 td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+.todo { background: #fdf6e3; border: 1px dashed #d9b96a; padding: 8px 12px; margin: 6px 0;
+  color: #7a5b12; font-size: 13px; }
+.todo::before { content: "【待补】"; font-weight: 700; }
 .sig { display: inline-block; border-radius: 3px; padding: 1px 9px; font-size: 12px; margin: 0 6px 6px 0; }
 .sig-neg { background: #fdecec; color: #b3261e; border: 1px solid #f3c1bd; }
 .sig-pos { background: #e9f6ec; color: #1e7b34; border: 1px solid #bfe3c8; }
 .sig-neu { background: #f0f0ee; color: #55534e; border: 1px solid #d9d6cf; }
 .hist { color: #6b6a66; }
 .note { font-size: 12px; color: #8a8884; margin-top: 4px; }
-.src { font-size: 12px; color: #8a8884; }
-.verdict { background: #f4f8fd; border: 1px solid #c5d9ef; padding: 10px 14px; margin: 10px 0; }
-.verdict b.tag { font-size: 15px; }
 </style></head><body><div class="page">
-<div class='rep-head'><div class='type'>信用主体信评报告 · 完整稿 · LLM 辅助</div><h1>中国诚通控股集团有限公司<span class='badge'>完整稿 · 2026-11-17</span></h1><div class='meta'>产业（央企·国有资本运营公司） · 北京 ｜ 数据截至 2026-11-16 收盘（财汇 中债估值/成交；存续券表 2026-11-12）｜ 生成 2026-11-17 ｜ 触发原因：估值上行（D1 +8.2bp / D5 +14.5bp / D20 +16.5bp）＋超长端低估值成交（24诚通控股MTN012B 27.45y -5.5bp、26诚通控股MTN003B 14.74y -10.1bp）＋6M 兑付 55 亿（占存续仅 2%）</div></div>
-<h2>信号快照（自动）</h2>
-<p><span class='sig sig-neg'>估值上行 · D1 +8.2bp / D5 +14.5bp / D20 +16.5bp</span><span class='sig sig-pos'>低估值成交 · 24诚通控股MTN012B（27.45y）-5.5bp、26诚通控股MTN003B（14.74y，11-16）<b>-10.1bp</b>——超长端获配置盘承接</span><span class='sig sig-pos'>6M 集中兑付 55.0 亿 · 仅占存续 2%（存续 106 只、曲线至 27y）</span></p>
-<p class='note'>口径：高收益=存续券行权剩余期限≤3y 且行权中债估值&gt;1.8%；偏离=活跃券成交收益率−中债估值（行权口径）；异常高估值阈值 2.0bp。D5 +14.5bp 与 11 月中旬全市场信用重定价同步；结构上超长端（15~30y）连续出现低估值成交（-5.5/-10.1bp），说明本轮调整中保险/配置盘对央企超长信用债承接积极——收益率上行对超长期限反而是配置窗口，与短端情绪性调整方向相反。</p>
-<h2>存续券概览（自动 · 2026-11-12，存续 106 只，代表性期限列示）</h2><table><thead><tr><th>债券简称</th><th>品种</th><th>发行方式</th><th class='num'>行权剩余期限(y)</th><th class='num'>行权估值(%)</th><th class='num'>成交收益率(%)</th><th class='num'>偏离(bp)</th><th class='num'>成交额(亿)</th></tr></thead><tbody><tr><td>21诚通24 / 22诚通02</td><td>公司债(公募)</td><td>公募</td><td class='num'>0.13~0.17</td><td class='num'>1.45~1.47</td><td class='num'>—</td><td class='num'>—</td><td class='num'>—</td></tr><tr><td>22诚通控股MTN003B</td><td>中票</td><td>公募</td><td class='num'>0.28</td><td class='num'>1.44</td><td class='num'>—</td><td class='num'>—</td><td class='num'>—</td></tr><tr><td>G诚通K01</td><td>公司债(公募)</td><td>公募</td><td class='num'>0.86</td><td class='num'>1.50</td><td class='num'>—</td><td class='num'>—</td><td class='num'>—</td></tr><tr><td>23诚通02/04</td><td>公司债(公募)</td><td>公募</td><td class='num'>1.34~1.41</td><td class='num'>1.52~1.53</td><td class='num'>—</td><td class='num'>—</td><td class='num'>—</td></tr><tr><td>23诚通控股MTN001A/002A 等</td><td>中票</td><td>公募</td><td class='num'>1.66~1.77</td><td class='num'>1.54~1.56</td><td class='num'>—</td><td class='num'>—</td><td class='num'>—</td></tr><tr><td>24诚通控股MTN001A</td><td>中票</td><td>公募</td><td class='num'>2.16</td><td class='num'>1.60</td><td class='num'>—</td><td class='num'>—</td><td class='num'>—</td></tr><tr><td>24诚通控股MTN014(稳增长扩投资专项债)</td><td>中票</td><td>公募</td><td class='num'>3.04</td><td class='num'>1.63</td><td class='num'>1.60</td><td class='num'>-2.7</td><td class='num'>0.61</td></tr><tr><td>26诚通13</td><td>公司债(公募)</td><td>公募</td><td class='num'>4.78</td><td class='num'>1.68</td><td class='num'>—</td><td class='num'>—</td><td class='num'>—</td></tr><tr><td>G诚通K02</td><td>公司债(公募)</td><td>公募</td><td class='num'>5.86</td><td class='num'>1.72</td><td class='num'>—</td><td class='num'>—</td><td class='num'>—</td></tr><tr><td>23诚通06~14</td><td>公司债(公募)</td><td>公募</td><td class='num'>6.43~6.66</td><td class='num'>1.78~1.79</td><td class='num'>—</td><td class='num'>—</td><td class='num'>—</td></tr><tr><td>24诚通控股MTN012A</td><td>中票</td><td>公募</td><td class='num'>7.45</td><td class='num'>1.90</td><td class='num'>1.92</td><td class='num'>+2.0</td><td class='num'>0.53</td></tr><tr><td>25诚通控股MTN001(稳增长扩投资专项债)</td><td>中票</td><td>公募</td><td class='num'>8.57</td><td class='num'>1.95</td><td class='num'>1.96</td><td class='num'>+1.2</td><td class='num'>0.30</td></tr><tr><td>25诚通K1</td><td>其他</td><td>公募</td><td class='num'>9.02</td><td class='num'>1.89</td><td class='num'>—</td><td class='num'>—</td><td class='num'>0.06</td></tr><tr><td><b>26诚通控股MTN003B(科创债)</b></td><td>中票</td><td>公募</td><td class='num'>14.74</td><td class='num'>2.27</td><td class='num'>2.16</td><td class='num'><b>-10.1</b></td><td class='num'>1.21</td></tr><tr><td>24诚通控股MTN004B/010A</td><td>中票</td><td>公募</td><td class='num'>17.2~17.4</td><td class='num'>2.26</td><td class='num'>2.25</td><td class='num'>-0.8~-1.4</td><td class='num'>0.12~0.11</td></tr><tr><td><b>24诚通控股MTN012B</b></td><td>中票</td><td>公募</td><td class='num'>27.45</td><td class='num'>2.51</td><td class='num'>2.45</td><td class='num'><b>-5.5</b></td><td class='num'>1.27</td></tr><tr><td>24诚通控股MTN009B/011B</td><td>中票</td><td>公募</td><td class='num'>27.35~27.43</td><td class='num'>2.50</td><td class='num'>2.46~2.48</td><td class='num'>-2.4~-4.5</td><td class='num'>0.12~0.23</td></tr></tbody></table><p class='note'>存续 106 只、全公募（中票+公司债+科创/绿色/专项债品种），期限 0.13~27.45y 完整曲线：短端 1.45%→5y 1.68%→10y 1.9%→15y 2.27%→27y 2.51%。发行人兼具「超长信用债供给主力」与「专项品种创新主体」（稳增长扩投资专项债/科创债/绿色债）双重身份，曲线为央企信用定价基准之一。6M 内到期 55 亿、占存续 2%——期限结构为池内最长、兑付压力最分散。</p>
-<h2>舆情与边际变化</h2>
-<h3>近 3 年舆情/公告历史（灰色可回溯）</h3><table><thead><tr><th>日期</th><th>方向</th><th>严重度</th><th>事件</th><th>来源</th></tr></thead><tbody><tr class='hist'><td>2026-11-09</td><td>利好</td><td>低</td><td>「十五五」拟新增基金投资约 1500 亿元、科技创新占比 ≥80%</td><td>news</td></tr><tr class='hist'><td>2026-07-19</td><td>中性</td><td>中</td><td>与中国国新同步公告增持 A 股：两公司合计斥资约 600 亿元（诚通累计投入近百亿元、使用回购增持再贷款），发挥资本市场稳定器作用；三季报后其千亿级持仓新进/增持多家 A 股公司</td><td>ann</td></tr><tr class='hist'><td>2024-09-15</td><td>中性</td><td>低</td><td>市场低迷期间公告旗下平台增持系列央国企 ETF、引领资金流向央国企，为当轮稳市操作组成部分</td><td>news</td></tr></tbody></table>
-<h3>近期动态与评级（2026-11-17 检索）</h3>
-<table><thead><tr><th>日期</th><th>事件</th><th>影响方向/程度</th><th>来源</th></tr></thead><tbody>
-<tr><td>2026-08-18</td><td>联合资信维持主体 AAA/稳定（gjdata cbondissuerrating）</td><td>稳定</td><td>gjdata cbondissuerrating</td></tr>
-<tr><td>2026-11-09</td><td>「十五五」规划发布会：拟新增基金投资约 1500 亿元、科技创新占比 ≥80%；基金板块现有规模超 6500 亿元（国调基金 3500 亿＋国改基金 2000 亿＋债转股基金 1000 亿＋专项基金），2025 年新设 300 亿土地资产盘活基金、筹建 300 亿诚通科创投资基金、100 亿诚通科创（江苏）基金</td><td>利好——国家级基金平台职能强化</td><td>东方财富/腾讯新闻/财联社 2026-11-10~11；中国诚通官网（集团简介/战略发展/大事记）</td></tr>
-<tr><td>2026-11</td><td>无新增负面；超长端连续低估值成交（-5.5/-10.1bp），估值 D5 +14.5bp 随市场</td><td>中性</td><td>news_data.json（asOf 2026-11-17）；财汇</td></tr>
+<div class='rep-head'><div class='type'>信用主体信评报告 · 完整稿</div><h1>中国诚通控股集团有限公司<span class='badge'>完整稿 · LLM 辅助</span></h1><div class='meta'>金融央企 · 国务院国资委直属（中央企业国有资本运营公司）｜ 数据截至 2026-11-27 收盘（财汇 中债估值/成交）；评级/财务数据源见各节标注 ｜ 生成 2026-11-30 ｜ 触发原因：无成稿报告（新建）；近期估值变动大 D20=+20.1bp</div></div>
+<h2>信号快照（自动）</h2><p><span class='sig sig-neu'>估值D1 +2.9bp</span><span class='sig sig-neg'>估值D5 +12.4bp</span><span class='sig sig-neg'>估值D20 +20.1bp</span><span class='sig sig-pos'>无高收益券</span><span class='sig sig-pos'>活跃券偏离-1.3bp·无异常成交</span><span class='sig sig-neu'>6M内兑付55亿（5只）·占比2%</span><span class='sig sig-neu'>单笔高估值成交+60.1bp（非活跃券）</span><span class='sig sig-pos'>无历史舆情记录</span></p><p class='note'>口径：高收益=存续券行权剩余期限≤3y 且行权中债估值&gt;阈值；偏离=活跃券成交收益率−中债估值；异常高估值阈值 2.0bp。库内主体评级：AAA/稳定，联合资信评估，2026-08-18 记录；联合资信 2026-05-22 跟踪评级维持 AAA/稳定（展望稳定）。</p>
+<h2>存续券概览（自动 · 2026-11-27）</h2><p>财汇快照存续公募债约 75 只（交易所/银行间去重后近似统计），数量超 40 只按期限段汇总，当日（2026-11-27）有成交券列明细。</p>
+<table><thead><tr><th>期限段</th><th class='num'>只数(约)</th><th class='num'>行权剩余期限区间(y)</th><th class='num'>行权估值区间(%)</th></tr></thead><tbody>
+<tr><td>0-1y</td><td class='num'>4</td><td class='num'>0.09-0.82</td><td class='num'>1.46-1.53</td></tr>
+<tr><td>1-2y</td><td class='num'>5</td><td class='num'>1.30-1.73</td><td class='num'>1.61-1.65</td></tr>
+<tr><td>2-5y</td><td class='num'>3</td><td class='num'>2.12-4.74</td><td class='num'>1.71-1.92</td></tr>
+<tr><td>5-7y</td><td class='num'>9</td><td class='num'>5.82-6.71</td><td class='num'>1.88-2.01</td></tr>
+<tr><td>7-10y</td><td class='num'>25</td><td class='num'>7.13-9.71</td><td class='num'>2.04-2.17</td></tr>
+<tr><td>10-15y</td><td class='num'>18</td><td class='num'>12.12-14.71</td><td class='num'>2.24-2.34</td></tr>
+<tr><td>17-18y</td><td class='num'>6</td><td class='num'>17.13-18.46</td><td class='num'>2.39-2.40</td></tr>
+<tr><td>27y+</td><td class='num'>5</td><td class='num'>27.31-27.49</td><td class='num'>2.54</td></tr>
 </tbody></table>
-<h2>股东背景与业务定位</h2>
-<p><b>国务院国资委监管的中央企业、两家中央国有资本运营公司之一</b>（另一家为中国国新）：1992 年起为首家国有资产经营公司试点，2016 年 2 月成为国有资本运营公司试点。职能三支柱：①<b>基金投资</b>——受托管理国家级基金群（国调基金 3500 亿、国改基金 2000 亿、债转股基金 1000 亿，合计规模超 6500 亿），「十五五」拟新增 1500 亿、科创占比 ≥80%；②<b>股权运作与资本市场稳定器</b>——2024-09 央国企 ETF 增持、2026-07 与国新合计 600 亿增持 A 股（自身投入近百亿、动用回购增持再贷款），千亿级持仓为市场稳定工具；③<b>资产经营</b>——央企重组整合、划入资产盘活（含纸业类等产业资产），2025 年新设 300 亿土地资产盘活基金。官网口径：试点以来（2016-）净资产增长 5.9 倍、净利润增长 9.1 倍，连续两年国资委考核 A 级；2025 年末目标并表资产约 7000 亿、净资产约 3000 亿、净利润约 120 亿（战略发展栏目，目标值口径；实际执行数以年报为准，本报告<b>暂未获取</b>2025 年实际数）。</p>
-<h2>资产质量与风险敞口</h2>
-<p>资产端以长期股权投资+基金份额+持股上市/非上市公司股权为主：①国家级基金为政策性委托管理（受托设立，风险收益主要由出资人分担，集团收取管理费并跟投）；②直投股权（含划入央企资产）价值随资本市场波动，2024-2026 年稳市增持形成的中长期股票持仓（千亿级）在市场上行期浮盈、下行期承压——2026 年 A 股中枢抬升背景下方向有利；③划入资产的盘活与处置（含土地盘活基金运作）是慢变量。减值风险集中在历史划入的经营性资产，规模与占比<b>暂未获取</b>（以年度报告为准）。</p>
-<h2>盈利与资本</h2>
-<p>盈利来源：基金管理费＋股权分红与处置收益＋公允价值变动——波动性天然高于产业类央企，但 2016 年试点以来净利润增长 9.1 倍、考核连续 A 级，趋势向上；2025 年目标净利润约 120 亿元（目标口径）。资本：净资产约 3000 亿（2025 目标），资产负债率处于运营公司合理区间（精确值<b>暂未获取</b>）；债券余额大（106 只）但期限极长，与长期股权资产久期匹配良好。</p>
-<h2>债务与偿债</h2>
-<p>债券端为池内最优质结构之一：106 只存续、全公募、0.13~27.45y 完整曲线，6M 内到期仅 55 亿（2%）——几乎不存在滚动压力；短端 1.45% 上下的融资成本为央企一流水平。2024-2026 年持续发行超长期限中票（15~30y）与专项品种（稳增长扩投资/科创/绿色），锁定长端低成本资金的同时成为市场「超长信用债」的基准供给方。11-16 超长端 -10.1bp 低估值成交（1.21 亿）显示保险资金在收益率上行中主动增配。</p>
+<h3>当日成交券明细（2026-11-27，按成交额降序）</h3>
+<table><thead><tr><th>债券简称</th><th>品种</th><th class='num'>行权剩余期限(y)</th><th class='num'>行权估值(%)</th><th class='num'>成交收益率(%)</th><th class='num'>偏离(bp)</th><th class='num'>成交额(亿)</th></tr></thead><tbody>
+<tr><td>26诚通控股MTN003B（科创债）★代表券</td><td>中票</td><td class='num'>14.71</td><td class='num'>2.34</td><td class='num'>2.33</td><td class='num'>-1.3</td><td class='num'>1.48</td></tr>
+<tr><td>24诚通控股MTN010A</td><td>中票</td><td class='num'>17.36</td><td class='num'>2.40</td><td class='num'>2.38</td><td class='num'>-1.6</td><td class='num'>1.12</td></tr>
+<tr><td>24诚通控股MTN006A</td><td>中票</td><td class='num'>7.25</td><td class='num'>2.06</td><td class='num'>2.02</td><td class='num'>-4.2</td><td class='num'>0.64</td></tr>
+<tr><td>24诚通控股MTN012A</td><td>中票</td><td class='num'>7.41</td><td class='num'>2.07</td><td class='num'>2.04</td><td class='num'>-3.4</td><td class='num'>0.63</td></tr>
+<tr><td>24诚通控股MTN004A</td><td>中票</td><td class='num'>7.17</td><td class='num'>2.05</td><td class='num'>2.02</td><td class='num'>-2.7</td><td class='num'>0.43</td></tr>
+<tr><td>24诚通控股MTN003B</td><td>中票</td><td class='num'>17.15</td><td class='num'>2.40</td><td class='num'>2.37</td><td class='num'>-3.0</td><td class='num'>0.34</td></tr>
+<tr><td>24诚通控股MTN005B</td><td>中票</td><td class='num'>17.19</td><td class='num'>2.40</td><td class='num'>2.37</td><td class='num'>-3.0</td><td class='num'>0.34</td></tr>
+<tr><td>24诚通控股MTN001A</td><td>中票</td><td class='num'>2.12</td><td class='num'>1.71</td><td class='num'>2.31</td><td class='num'><b>+60.1</b></td><td class='num'>0.31</td></tr>
+<tr><td>23诚通控股MTN002B</td><td>中票</td><td class='num'>6.65</td><td class='num'>2.01</td><td class='num'>2.01</td><td class='num'>+0.1</td><td class='num'>0.22</td></tr>
+<tr><td>24诚通控股MTN011A</td><td>中票</td><td class='num'>7.39</td><td class='num'>2.07</td><td class='num'>2.08</td><td class='num'>+1.1</td><td class='num'>0.21</td></tr>
+<tr><td>26诚通控股MTN003A（科创债）</td><td>中票</td><td class='num'>9.71</td><td class='num'>2.17</td><td class='num'>2.15</td><td class='num'>-1.7</td><td class='num'>0.20</td></tr>
+<tr><td>24诚通控股MTN007A</td><td>中票</td><td class='num'>7.27</td><td class='num'>2.06</td><td class='num'>1.95</td><td class='num'>-10.7</td><td class='num'>0.11</td></tr>
+<tr><td>25诚通K1</td><td>公司债(公募)</td><td class='num'>8.98</td><td class='num'>2.07</td><td class='num'>—</td><td class='num'>—</td><td class='num'>0.05</td></tr>
+</tbody></table>
+<p class='note'>★代表券=当日成交额最大存续券。要点：①成交集中于 7y+ 与 17y+ 超长端，主流成交偏离 -1.3~-4.2bp（买盘偏强），无异常高估值成交信号；②24诚通控股MTN001A（2.12y）单笔 +60.1bp、仅 0.31 亿元，属 2-3y 段流动性稀缺券的单笔个案定价，非活跃券、不构成主体层面信号（面板异常成交判定亦未触发）；③品种结构：存续债含科创债（26控股MTN001A/002A/003A、MTN003B 等）与稳增长扩投资专项债（24MTN014、25控股MTN001/MTN003），政策性融资工具运用充分；期限结构显著超长化（10y 以上约 29 只、最长 27.5y），锁定长期限低成本资金。</p>
+<h2>舆情与边际变化</h2><h3>近 3 年舆情/公告历史（灰色可回溯）</h3>
+<table><thead><tr><th>日期</th><th>方向</th><th>严重度</th><th>事件</th><th>来源</th></tr></thead><tbody><tr class='hist'><td colspan='5'>（news_history 库内无该主体舆情/公告历史记录；库自 2026-11 起沉淀）</td></tr></tbody></table>
+<p class='note'>本期扫描窗口（2026-11-30）无新增主体舆情/公告。公开信息面的近期边际：2026 年三季度诚通系（诚通资本、诚旸投资）作为「稳市」执行主体聚焦国资央企上市公司买入近百亿元（见「业务与资产结构」节），属正面职能性事件；无负面舆情记录。</p>
+<h2>股权结构与职能定位</h2>
+<p>公司为国务院国资委直属中央企业（国有独资），系两家中央企业国有资本运营公司试点之一（另一家为中国国新），亦为首家国有资产经营公司试点单位（2016 年 2 月纳入国有资本运营公司试点，来源：公司官网 cctgroup.com.cn）。职能定位与产业央企不同：以国有资本运营为主业，通过基金投资、股权运作、资产管理与划转承接实现国有资本布局调整，考核以资本回报与布局优化为导向。试点以来公司披露净资产较试点前增长约 6.5 倍、净利润增长约 9.3 倍（公司口径，转载于上海证券报·中国证券网 2026）。下辖中国纸业投资集团等实业平台，并作为国调基金、混改基金等国家级基金的运营主体（来源：联合资信跟踪评级报告 2026-05-22、公司官网）。</p>
+<h2>业务与资产结构</h2>
+<p><b>基金业务（核心资产）：</b>截至 2024 年末管理基金（含国调基金一二期、混改基金等）认缴规模超 3600 亿元、实缴 2835 亿元；2026 年披露口径为 9 只基金总规模 7100 亿元、实缴超 3000 亿元、累计投资项目 400 余个、交易规模超 2500 亿元（来源：公司披露，转载于上海证券报·中国证券网/中国证券网 2026）。「十五五」期间拟新增基金投资 1500 亿元、超八成投向科技创新。</p>
+<p><b>股权运作与市场稳定职能：</b>2026 年三季度诚通系（诚通资本、诚旸投资）聚焦国资央企上市公司累计买入近百亿元，并表示后续以自有资金及股票回购增持再贷款继续增持（来源：证券时报 2026-10 转载）。该职能与 2026-11 国常会「国家队+类平准基金+充足流动性」稳市机制升级相衔接（本期环境预警 2026-11-30），公司作为中央资本运营平台的政策工具属性进一步强化，负债端（科创债、稳增长专项债）与资产端（基金、股权投资）均嵌入政策框架，信用背景深厚。</p>
+<p><b>实业与上市平台：</b>中国纸业等实业板块经营稳定（明细暂未获取）；港股上市子公司中国诚通发展集团（0217.HK）2025 年营收 5.78 亿元、净利润 0.47 亿元，体量占比小（来源：公司公告）。合并口径总资产/净利润最新年度数（2025 年报口径）暂未获取，待跟踪评级报告全文或年报数据补录。</p>
+<h2>债务结构与偿债能力</h2>
+<table><thead><tr><th>指标</th><th class='num'>数值</th><th>口径与来源</th></tr></thead><tbody>
+<tr><td>本部资产负债率</td><td class='num'>74.88%</td><td>2025 年末，联合资信评级报告 2026-08-25</td></tr>
+<tr><td>本部全部债务资本化比率</td><td class='num'>74.11%</td><td>2025 年末，同上</td></tr>
+<tr><td>本部有息债务年均复合增速</td><td class='num'>+9.36%</td><td>2023-2025，同上</td></tr>
+<tr><td>合并资产负债率</td><td class='num'>60.62% → 59.56%</td><td>2024 年末 → 2025 年末，公司债券受托管理报告（2025 年度）</td></tr>
+<tr><td>合并总资产 / 净利润</td><td class='num'>暂未获取</td><td>2025 年报口径待补录</td></tr>
+<tr><td>存续公募债券</td><td class='num'>约 75 只</td><td>财汇 2026-11-27 快照（见存续券概览）</td></tr>
+<tr><td>6M 内到期（due180）</td><td class='num'>55.0 亿（5 只，占存量约 2%）</td><td>财汇 2026-11-27，trades_data</td></tr>
+</tbody></table>
+<p class='note'>要点：①本部口径高杠杆（负债率 74.88%、资本化比率 74.11%）是国有资本运营公司的模式特征——本部资产以股权与基金份额为主、偿债现金流依赖分红/退出回收与再融资，需与本部有息债务增速（CAGR 9.36%）一并跟踪，但该杠杆由国资委注资、划入资产与政策性负债工具支撑，与产业类央企的债务性质不同；②合并口径负债率约 60% 且 2025 年边际回落（60.62%→59.56%，受托管理报告口径，方向以报告原文为准）；③公开市场偿付压力极低：6M 内到期仅 55 亿元、占存量约 2%，无集中兑付；超长债为主的期限结构将再融资需求大幅后置；④估值全曲线 1.46%（0-1y）—2.54%（27y+），AAA 央企曲线形态陡峭主要反映久期而非信用利差。</p>
+<h2>外部支持</h2>
+<p>联合资信评级报告（2026-08-25）明确：公司为国资委直属两大国有资本运营公司之一、职能定位突出，获得政府支持力度大，持续接收政府支持（含划转资产等）。试点以来多次承接国有资本划转与专项改革任务（国调基金、混改基金、港股通/央企重组整合等，明细暂未获取），外部支持层级为中央政府/国资委级，为主体信用的核心支撑。无对外担保/增信敞口的最新披露明细（暂未获取，待年报核实）。</p>
 <h2>信用资质研判与关键事项</h2>
-<div class='verdict'><b class='tag'>研判：稳健（国有资本运营公司＋AAA＋6500 亿国家级基金平台＋超长久期债券结构；池内最高信用档之一）</b><br>支撑：①国务院国资委直管央企、两家国有资本运营公司之一，职能不可替代；②AAA/稳定（联合资信 2026-08-18）；③基金板块超 6500 亿（国调 3500 亿＋国改 2000 亿＋债转股 1000 亿），「十五五」再增 1500 亿——国家级平台卡位；④试点以来净资产×5.9、净利润×9.1，考核连续 A 级；⑤债券 6M 内到期仅占 2%，期限结构为池内最优；⑥短端融资成本 1.45%~1.50%（央企一流）。<br>约束：①盈利依赖资本市场（公允价值变动波动大）；②稳市增持职能在市场极端下行时形成或有风险敞口（政策性托底持仓）；③划入资产盘化为慢变量。</div>
-<h3>影响盈利与偿债能力事项</h3>
-<ul>
-<li>资本市场波动 —— 事件：千亿级股票持仓+股权投资公允价值波动 → 影响路径：利润表年度间波动 → 程度：低（3000 亿净资产缓冲，2016 年以来趋势向上）。</li>
-</ul>
-<h3>影响现金流事项</h3>
-<ul>
-<li>无实质兑付压力 —— 6M 内 55 亿/2% → 程度：低（几乎可忽略）。</li>
-<li>稳市增持投入 —— 事件：极端行情下的政策性买入 → 影响路径：短期现金流出，但使用再贷款等低成本工具且历史均获利退出 → 程度：低。</li>
-</ul>
-<h3>影响信用资质其他事项</h3>
-<ul>
-<li>估值上行 D5 +14.5bp —— 全市场信用重定价同步，超长端反向获低估值承接 → 程度：低（市场性，且结构上偏正面）。</li>
-</ul>
+<p><b>研判：稳健</b>（金融央企、国资委直属两大国有资本运营公司之一，AAA/稳定（联合资信 2026-05-22 跟踪维持）；职能定位带来强且持续的政策支持；本部高杠杆为运营公司模式特征、由注资与划入资产支撑；债券以超长债为主、6M 兑付占比仅 2%，公开市场偿付压力极低；本期估值上行为市场性调整，无主体事件对应）。</p>
+<table><thead><tr><th>事件</th><th>影响路径</th><th>程度</th></tr></thead><tbody>
+<tr><td>估值 D20 +20.1bp / D5 +12.4bp</td><td>11 月末债市整体回调、超长端（14.7y 代表券）久期放大；活跃券成交偏离 -1.3bp 正常，无主体走阔证据</td><td>低（市场性）</td></tr>
+<tr><td>本部资产负债率 74.88%、本部有息 CAGR 9.36%</td><td>运营公司资产为股权/基金份额，本部偿债依赖分红与退出回收；若基金回报率下行或政策任务加杠杆，本部流动性缓冲收窄</td><td>低-中（结构性关注）</td></tr>
+<tr><td>24诚通控股MTN001A 单笔 +60.1bp 成交</td><td>2-3y 段流动性稀缺券 0.31 亿个案定价，样本单一、不代表曲线水平</td><td>低（噪音）</td></tr>
+<tr><td>诚通系 2026Q3 增持国资央企近百亿、拟动用再贷款续增</td><td>政策维稳职能强化→与中央支持绑定更深；同时新增权益敞口依赖市场表现，极端情形下形成账面波动</td><td>正面（净利好）</td></tr>
+</tbody></table>
 <h2>结论与后续跟踪</h2>
-<p><b>判断：</b>中央国有资本运营公司，AAA＋国家级基金平台＋超长债结构，信用资质<b>稳健</b>（池内最高档）；本报告的实际意义更多在曲线与策略层面——诚通曲线是央企超长信用债定价锚。</p>
-<p><b>前值→本次边际：</b>首次覆盖（无前值）。锚定基线：AAA/稳定（联合资信 2026-08-18）；「十五五」新增基金投资 1500 亿（2026-11-09 发布）；曲线 1.45%~2.51%（0.13~27.45y）；D1 +8.2bp / D5 +14.5bp（随市场）。</p>
-<p><b>可验证跟踪点：</b>①2025 年年报实际资产/净资产/净利润（对照 7000/3000/120 亿目标）；②「十五五」1500 亿基金投资的落地节奏与科创占比；③超长端（15~30y）新发利率（若 27y 中票突破 2.7% 需归因利率中枢而非信用）；④稳市增持持仓的季度变动。</p>
-<p><b>估值观点：</b>曲线 1.45%~2.51% 为完整央企基准曲线。本轮调整中 D5 +14.5bp 为市场性，而超长端连续低估值成交（-5.5/-10.1bp）表明配置盘正利用调整增配——27y 2.45%~2.51%、15y 2.16%（11-16 成交）对保险与负债久期长的账户具备吸引力；短中端 1.45%~1.68% 定价紧凑无超额。策略含义：诚通超长债是本轮信用调整中「越调越买」的品种代表。</p>
-<p class='src'>数据来源：财汇中债估值/成交（2026-11-12/2026-11-16，trades_data.json/bonds_dump.json）；gjdata cbondissuerrating（AAA/稳定 2026-08-18 联合资信）；中国诚通官网（集团简介/战略发展/大事记：国有资本运营公司试点、净资产×5.9/净利润×9.1、2025 年目标 7000 亿资产/3000 亿净资产/120 亿净利、基金板块超 6500 亿构成、300 亿土地盘活基金、诚通科创基金）；东方财富/腾讯新闻/财联社 2026-11-10~11（「十五五」1500 亿基金规划发布会）；公司公告/媒体 2026-07-19、2024-09（稳市增持，经 news_history 留存）。2025 年实际财务数、划入资产明细暂未获取处均已注明。</p>
-</div></body></html>
+<p><b>判断：稳健。</b> 前值→本次：2026-11-17 曾生成框架稿（分析章节为【待补】占位），本次为首次完整研判、补齐股权定位/基金与负债结构/估值全链；边际上无新增负面事件，近 20 日估值 +20.1bp 与 11 月末超长债市场性回调一致（久期放大），活跃券偏离 -1.3bp、主流成交全线低估值，主体层面无独立走阔信号。</p>
+<p><b>后续跟踪（可验证）：</b>①联合资信 2027 年度跟踪评级——重点核对本部有息债务增速与资本化比率走势，并补录合并口径总资产/净利润（本次暂未获取）；②6M 内 5 只 55 亿元到期券兑付（占比仅 2%，无压力预期）；③诚通系增持节奏与股票回购增持再贷款工具落地规模（政策职能履行的负债/资产匹配）；④「十五五」1500 亿元新增基金投放进度与超八成投科技创新的投向落地。</p>
+<p><b>估值观点：</b>超长端 2.33-2.54%（14.7y-27.5y）提供曲线后段票息，AAA 金融央企信用风险极低、风险主要是利率久期风险；7y 段主流成交 -2~-4bp 偏低估值，配置盘可按曲线正常执行。2-3y 段成交稀薄（MTN001A 单笔 +60bp），交易盘不应以单笔成交作为该段定价基准。</p>
+<p class='note'>数据来源汇总：财汇中债估值/成交（2026-11-27）｜联合资信跟踪评级报告 2026-05-22（上交所披露 static.sse.com.cn/disclosure/bond/announcement/company/c/new/2026-05-22/137852_20260522_MIB3.pdf）｜联合资信评级报告 2026-08-25（lhratings.com/uploads/file/20260825/g41031d10d4.pdf）｜公司债券受托管理报告（2025 年度，新浪财经披露 gu.sina.cn）｜公司官网 cctgroup.com.cn｜上海证券报·中国证券网（基金规模与十五五规划，chinastarmarket.cn/detail/2530683）｜证券时报（2026Q3 诚通系增持）。生成：信评报告自动联动管线 2026-11-30，LLM 辅助，人工复核前仅供参考。</p></div></body></html>
